@@ -1,26 +1,26 @@
 class Dam < Formula
   desc "Hold Unix pipeline flow until release conditions are satisfied"
   homepage "https://github.com/zaubermaerchen/dam"
-  version "0.5.3"
+  version "0.6.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/zaubermaerchen/dam/releases/download/v0.5.3/dam_v0.5.3_darwin_arm64.tar.gz"
-      sha256 "65784b026a8c972820517108c8d29ee8c624265efaa62f171cf5705673f8bee2"
+      url "https://github.com/zaubermaerchen/dam/releases/download/v0.6.0/dam_v0.6.0_darwin_arm64.tar.gz"
+      sha256 "c0b90988de863d715b7a735517fe6239c7becfa8eb180f60fac7a5fbc58b6524"
     else
-      url "https://github.com/zaubermaerchen/dam/releases/download/v0.5.3/dam_v0.5.3_darwin_amd64.tar.gz"
-      sha256 "c0f4ca44e63c5246ee1d6719a75114a3e466a64b031adb91c9e9b1a7a597d64b"
+      url "https://github.com/zaubermaerchen/dam/releases/download/v0.6.0/dam_v0.6.0_darwin_amd64.tar.gz"
+      sha256 "4db074dd101a900a9f5ebf34984b125196fd7aa75c658ba2028f88ca4477f717"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/zaubermaerchen/dam/releases/download/v0.5.3/dam_v0.5.3_linux_arm64.tar.gz"
-      sha256 "e77c17847b6580691a036d0029708372815157b5a0c6630841e7b4eba87fb05a"
+      url "https://github.com/zaubermaerchen/dam/releases/download/v0.6.0/dam_v0.6.0_linux_arm64.tar.gz"
+      sha256 "f9db133a7ab95dd48f7e90e0e74baa60f657fb1972e58d54ca96746d492892da"
     else
-      url "https://github.com/zaubermaerchen/dam/releases/download/v0.5.3/dam_v0.5.3_linux_amd64.tar.gz"
-      sha256 "6b4b24d629a566821a9b5aafe122fee37011592126f4e76e501f400205a4e68a"
+      url "https://github.com/zaubermaerchen/dam/releases/download/v0.6.0/dam_v0.6.0_linux_amd64.tar.gz"
+      sha256 "4e9a9b56a659bae899edbed205aadd0638345bd03f575573b15a66be32e8f988"
     end
   end
 
