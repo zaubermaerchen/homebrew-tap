@@ -9,7 +9,7 @@ validation or Homebrew tests prevent write-token creation and PR mutation.
 
 The supported caller must be `zaubermaerchen/<formula>`. Stable tags are `vX.Y.Z`;
 draft/prerelease releases are rejected. Required archives are darwin/linux ×
-arm64/amd64. khsier, pipewisp and dam use `<tool>_<tag>_<os>_<arch>.tar.gz`;
+arm64/amd64. khsier, pipewisp, dam and sigtap use `<tool>_<tag>_<os>_<arch>.tar.gz`;
 outage, sluice and trysudo use `<tool>-<tag>-<os>-<arch>.tar.gz`. All use `SHA256SUMS`.
 Checksums must use the standard `sha256sum` format with one entry per filename;
 missing, duplicate or malformed entries fail. The updater does not regenerate
@@ -48,6 +48,16 @@ The calling workflow runs only after trusted stable-tag releases or a maintainer
 rerun of a release workflow run that already contains the caller; never expose the key to fork PR jobs or `pull_request_target` jobs.
 The caller's `GITHUB_TOKEN` needs only `contents: read`; it is used for release
 metadata, not writing to the tap. App-created PRs can trigger this tap's checks.
+
+## Bootstrap sigtap
+
+The initial Formula uses the published v0.1.0 release. The updater reads the
+existing Formula from main, so merge the tap registration before enabling the
+caller in sigtap. The extra Linux armv6 archive is outside the tap matrix.
+
+Reuse the App settings below and set `formula: sigtap`. Pin both `uses` and
+`automation-ref` to the same reviewed tap commit containing sigtap support.
+Verify the update PR and both Brew jobs on the next stable release.
 
 ## Deploy khsier first
 
