@@ -1,26 +1,26 @@
 class Sluice < Formula
   desc "Switch Unix pipeline flow between open and closed states"
   homepage "https://github.com/zaubermaerchen/sluice"
-  version "0.2.4"
+  version "0.3.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/zaubermaerchen/sluice/releases/download/v0.2.4/sluice-v0.2.4-darwin-arm64.tar.gz"
-      sha256 "786bc68b2b90bfd3d8670e033e4a1c993fce4782047eac8821f5d3259e4e02f6"
+      url "https://github.com/zaubermaerchen/sluice/releases/download/v0.3.0/sluice-v0.3.0-darwin-arm64.tar.gz"
+      sha256 "8fd0e55b6afdba73a9225f324c7e714e5cef84c9bbde963309bb8b64496cf8a5"
     else
-      url "https://github.com/zaubermaerchen/sluice/releases/download/v0.2.4/sluice-v0.2.4-darwin-amd64.tar.gz"
-      sha256 "796742ce1f381629b2352929d9130c2fe14a7844cf1d73514ecbf51b5b22fd1b"
+      url "https://github.com/zaubermaerchen/sluice/releases/download/v0.3.0/sluice-v0.3.0-darwin-amd64.tar.gz"
+      sha256 "f9848687a5f161e2a5a3162f4b5fbcc27191a9f176b86695973a310762d1ca70"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/zaubermaerchen/sluice/releases/download/v0.2.4/sluice-v0.2.4-linux-arm64.tar.gz"
-      sha256 "dd251a4e08192e3946d74baec35eb4aaa48747f51c8ad8fa0f687d92cb93acfb"
+      url "https://github.com/zaubermaerchen/sluice/releases/download/v0.3.0/sluice-v0.3.0-linux-arm64.tar.gz"
+      sha256 "30a73fdaefaf93f327b33ecb4310247a4b980141a30d72cf1898edd3d16483c9"
     else
-      url "https://github.com/zaubermaerchen/sluice/releases/download/v0.2.4/sluice-v0.2.4-linux-amd64.tar.gz"
-      sha256 "5c85f1e9c1d28146b082e8ff1856da5ce265962cbc6f6684d59634b21e0597df"
+      url "https://github.com/zaubermaerchen/sluice/releases/download/v0.3.0/sluice-v0.3.0-linux-amd64.tar.gz"
+      sha256 "675e0250cdb950a5b3a75e4f5cdc3485bc1ff7c4b4efbd073ceb0bbdd45ff75a"
     end
   end
 
