@@ -8,7 +8,7 @@ import re
 import urllib.request
 
 OWNER = "zaubermaerchen"
-TOOLS = {"khsier": "_", "pipewisp": "_", "dam": "_", "outage": "-", "sluice": "-", "trysudo": "-"}
+TOOLS = {"khsier": "_", "pipewisp": "_", "dam": "_", "outage": "-", "sluice": "-", "trysudo": "-", "sigtap": "_"}
 PLATFORMS = (("darwin", "arm64"), ("darwin", "amd64"), ("linux", "arm64"), ("linux", "amd64"))
 
 

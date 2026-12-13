@@ -13,13 +13,14 @@ brew install zaubermaerchen/tap/dam
 brew install zaubermaerchen/tap/outage
 brew install zaubermaerchen/tap/sluice
 brew install zaubermaerchen/tap/trysudo
+brew install zaubermaerchen/tap/sigtap
 ```
 
 Alternatively, add the tap first:
 
 ```sh
 brew tap zaubermaerchen/tap
-brew install khsier pipewisp dam outage sluice trysudo
+brew install khsier pipewisp dam outage sluice trysudo sigtap
 ```
 
 ## Available formulae
@@ -32,6 +33,7 @@ brew install khsier pipewisp dam outage sluice trysudo
 | [outage](https://github.com/zaubermaerchen/outage) | Cut flow when a condition is triggered |
 | [sluice](https://github.com/zaubermaerchen/sluice) | Switch flow between open and closed states |
 | [trysudo](https://github.com/zaubermaerchen/trysudo) | Run with sudo when allowed, otherwise directly |
+| [sigtap](https://github.com/zaubermaerchen/sigtap) | Emit Unix signals as JSON Lines |
 
 ## Upgrade
 
@@ -39,7 +41,7 @@ Update Homebrew and upgrade the installed formulae:
 
 ```sh
 brew update
-brew upgrade khsier pipewisp dam outage sluice trysudo
+brew upgrade khsier pipewisp dam outage sluice trysudo sigtap
 ```
 
 ## Formula checks

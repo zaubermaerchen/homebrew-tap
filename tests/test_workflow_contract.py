@@ -36,10 +36,15 @@ class WorkflowContractTests(unittest.TestCase):
         self.assertIn('brew install "zaubermaerchen/tap/$FORMULA"', brew)
         self.assertIn('brew test "zaubermaerchen/tap/$FORMULA"', brew)
 
-    def test_caller_guard_allows_trysudo_and_rejects_other_sources(self):
+    def test_caller_guard_allows_matching_repositories_and_rejects_other_sources(self):
         step = WORKFLOW.read_text().split('      - name: Validate caller and trusted revision\n', 1)[1]
         script = textwrap.dedent(step.split('        run: |\n', 1)[1].split('      - uses:', 1)[0])
         for formula, repository, ref, allowed in (
+            ('sigtap', 'zaubermaerchen/sigtap', 'main', True),
+            ('sigtap', 'zaubermaerchen/sigtap', 'a' * 40, True),
+            ('sigtap', 'other/sigtap', 'main', False),
+            ('sigtap', 'zaubermaerchen/trysudo', 'main', False),
+            ('sigtap', 'zaubermaerchen/sigtap', 'unreviewed-branch', False),
             ('trysudo', 'zaubermaerchen/trysudo', 'main', True),
             ('trysudo', 'zaubermaerchen/trysudo', 'a' * 40, True),
             ('trysudo', 'other/trysudo', 'main', False),

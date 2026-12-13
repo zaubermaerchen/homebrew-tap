@@ -21,8 +21,16 @@ class UpdateFormulaTests(unittest.TestCase):
         checksums = "\n".join(f"{str(i + 1) * 64}  {name}" for i, name in enumerate(names))
         return release, checksums
 
+    def test_sigtap_asset_names(self):
+        self.assertEqual(self.updater.asset_names("sigtap", "v1.2.3"), [
+            "sigtap_v1.2.3_darwin_arm64.tar.gz",
+            "sigtap_v1.2.3_darwin_amd64.tar.gz",
+            "sigtap_v1.2.3_linux_arm64.tar.gz",
+            "sigtap_v1.2.3_linux_amd64.tar.gz",
+        ])
+
     def test_update_preserves_all_other_formula_content_and_is_idempotent(self):
-        for tool in ("khsier", "pipewisp", "dam", "outage", "sluice", "trysudo"):
+        for tool in ("khsier", "pipewisp", "dam", "outage", "sluice", "trysudo", "sigtap"):
             with self.subTest(tool=tool):
                 original = (ROOT / "Formula" / f"{tool}.rb").read_text()
                 release, sums = self.fixture(tool)
