@@ -1,26 +1,26 @@
 class Outage < Formula
   desc "Cut Unix pipeline flow when a condition is triggered"
   homepage "https://github.com/zaubermaerchen/outage"
-  version "0.5.2"
+  version "0.6.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/zaubermaerchen/outage/releases/download/v0.5.2/outage-v0.5.2-darwin-arm64.tar.gz"
-      sha256 "beaa3355f7c89a6d4f28e25790b55ec2175ba656b05c5627b3cd28a6cafda891"
+      url "https://github.com/zaubermaerchen/outage/releases/download/v0.6.0/outage-v0.6.0-darwin-arm64.tar.gz"
+      sha256 "a23783728fac03bdebb07d05b2b350963fbc156f86d7e7e17added0c833281b2"
     else
-      url "https://github.com/zaubermaerchen/outage/releases/download/v0.5.2/outage-v0.5.2-darwin-amd64.tar.gz"
-      sha256 "a56751c64057ae021173123a115a7d1a316c8704319bf60704e93f4017f03a63"
+      url "https://github.com/zaubermaerchen/outage/releases/download/v0.6.0/outage-v0.6.0-darwin-amd64.tar.gz"
+      sha256 "e61f75b8224bad3e480e95a42ed77c3f2e97bf7f3fe777f3af65e76d406797b1"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/zaubermaerchen/outage/releases/download/v0.5.2/outage-v0.5.2-linux-arm64.tar.gz"
-      sha256 "f3702128e4e88bd3a229049cad2408571eccadb791f6b4e3a1459e3e3e174813"
+      url "https://github.com/zaubermaerchen/outage/releases/download/v0.6.0/outage-v0.6.0-linux-arm64.tar.gz"
+      sha256 "afb5fda8414d990c3bb03790e092cefe078dfdd6b96a9fe844d2fa022f089e06"
     else
-      url "https://github.com/zaubermaerchen/outage/releases/download/v0.5.2/outage-v0.5.2-linux-amd64.tar.gz"
-      sha256 "65d9ff7ca78a00a4dd5afbb717bb09c7aea09f0e7033484b42ba46d0d1efe40a"
+      url "https://github.com/zaubermaerchen/outage/releases/download/v0.6.0/outage-v0.6.0-linux-amd64.tar.gz"
+      sha256 "bfe3eae11995861eaab61c0c3d6d98bcd9ea6e2ea8234cc50f924013458e4118"
     end
   end
 
