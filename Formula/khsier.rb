@@ -1,26 +1,26 @@
 class Khsier < Formula
   desc "Small stream-boundary observer for Unix pipelines"
   homepage "https://github.com/zaubermaerchen/khsier"
-  version "0.8.0"
+  version "0.9.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/zaubermaerchen/khsier/releases/download/v0.8.0/khsier_v0.8.0_darwin_arm64.tar.gz"
-      sha256 "366301dbdc272b11550f2a505086b21176a323d4ccd3323d032066bd4c5f8b54"
+      url "https://github.com/zaubermaerchen/khsier/releases/download/v0.9.0/khsier_v0.9.0_darwin_arm64.tar.gz"
+      sha256 "ca4e7208ca1d35a345987c6ea32ca27113180e53b34059b12d80363aa8c9a153"
     else
-      url "https://github.com/zaubermaerchen/khsier/releases/download/v0.8.0/khsier_v0.8.0_darwin_amd64.tar.gz"
-      sha256 "d3d9fe70a3913902f85c868e03f486ab423690ea7c506ef275c63c7b00b54022"
+      url "https://github.com/zaubermaerchen/khsier/releases/download/v0.9.0/khsier_v0.9.0_darwin_amd64.tar.gz"
+      sha256 "b24f160686613049029ed729b12ff3b8286631bf9ce684b770a56ee08826532f"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/zaubermaerchen/khsier/releases/download/v0.8.0/khsier_v0.8.0_linux_arm64.tar.gz"
-      sha256 "72ef7768aaa718b26d5c2904839efa3ab210732d5c5cdc7503c2734597dd37e5"
+      url "https://github.com/zaubermaerchen/khsier/releases/download/v0.9.0/khsier_v0.9.0_linux_arm64.tar.gz"
+      sha256 "fc19c7444e0b631ce35ea57563882d4c6ca894c812235a7de67699063ad00458"
     else
-      url "https://github.com/zaubermaerchen/khsier/releases/download/v0.8.0/khsier_v0.8.0_linux_amd64.tar.gz"
-      sha256 "dd0364af698be8418a30645ec8ba3506bed60552d8ce6958d2764d8f4207c979"
+      url "https://github.com/zaubermaerchen/khsier/releases/download/v0.9.0/khsier_v0.9.0_linux_amd64.tar.gz"
+      sha256 "7e8694fb5adaaf67c05bbe533286f5db1db1c6a7cc7156536f98ef4adbcd78d4"
     end
   end
 
